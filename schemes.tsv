@@ -1,0 +1,38 @@
+species	downloader	site	key_name	url
+Acinetobacter baumannii	bigsdb_auth	PubMLST	PubMLST	https://rest.pubmlst.org/db/pubmlst_abaumannii_seqdef/schemes/1
+Bacillus subtilis	bigsdb_auth	PubMLST	PubMLST	https://rest.pubmlst.org/db/pubmlst_bsubtilis_seqdef/schemes/1
+Bordetella pertussis	bigsdb_auth	Pasteur	Pasteur	https://bigsdb.pasteur.fr/api/db/pubmlst_bordetella_seqdef/schemes/3
+Campylobacter_D coli	bigsdb_auth	PubMLST	PubMLST	https://rest.pubmlst.org/db/pubmlst_campylobacter_seqdef/schemes/1
+Campylobacter_D jejuni	bigsdb_auth	PubMLST	PubMLST	https://rest.pubmlst.org/db/pubmlst_campylobacter_seqdef/schemes/1
+Clostridioides difficile	bigsdb_auth	PubMLST	PubMLST	https://rest.pubmlst.org/db/pubmlst_cdifficile_seqdef/schemes/1
+Enterobacter hormaechei_A	bigsdb_auth	PubMLST	PubMLST	https://rest.pubmlst.org/db/pubmlst_ecloacae_seqdef/schemes/1
+Enterococcus faecalis	bigsdb_auth	PubMLST	PubMLST	https://rest.pubmlst.org/db/pubmlst_efaecalis_seqdef/schemes/1
+Enterococcus_B faecium	bigsdb_auth	PubMLST	PubMLST	https://rest.pubmlst.org/db/pubmlst_efaecium_seqdef/schemes/1
+Escherichia coli	enterobase			https://enterobase.warwick.ac.uk/schemes/Escherichia.Achtman7GeneMLST
+Haemophilus influenzae	bigsdb_auth	PubMLST	PubMLST	https://rest.pubmlst.org/db/pubmlst_hinfluenzae_seqdef/schemes/1
+Haemophilus influenzae_d	bigsdb_auth	PubMLST	PubMLST	https://rest.pubmlst.org/db/pubmlst_hinfluenzae_seqdef/schemes/1
+Haemophilus influenzae_e	bigsdb_auth	PubMLST	PubMLST	https://rest.pubmlst.org/db/pubmlst_hinfluenzae_seqdef/schemes/1
+Klebsiella pneumoniae	bigsdb_auth	Pasteur	Pasteur	https://bigsdb.pasteur.fr/api/db/pubmlst_klebsiella_seqdef/schemes/1
+Klebsiella quasipneumoniae	bigsdb_auth	Pasteur	Pasteur	https://bigsdb.pasteur.fr/api/db/pubmlst_klebsiella_seqdef/schemes/1
+Listeria monocytogenes	bigsdb_auth	Pasteur	Pasteur	https://bigsdb.pasteur.fr/api/db/pubmlst_listeria_seqdef/schemes/2
+Listeria monocytogenes_B	bigsdb_auth	Pasteur	Pasteur	https://bigsdb.pasteur.fr/api/db/pubmlst_listeria_seqdef/schemes/2
+Mycobacterium abscessus	bigsdb_auth	PubMLST	PubMLST	https://rest.pubmlst.org/db/pubmlst_mabscessus_seqdef/schemes/1
+Mycobacterium avium	bigsdb_auth	PubMLST	PubMLST	https://rest.pubmlst.org/db/pubmlst_mycobacteria_seqdef/schemes/2
+Mycobacterium tuberculosis	bigsdb_auth	PubMLST	PubMLST	https://rest.pubmlst.org/db/pubmlst_mycobacteria_seqdef/schemes/2
+Neisseria gonorrhoeae	bigsdb_auth	PubMLST	PubMLST	https://rest.pubmlst.org/db/pubmlst_neisseria_seqdef/schemes/1
+Neisseria meningitidis	bigsdb_auth	PubMLST	PubMLST	https://rest.pubmlst.org/db/pubmlst_neisseria_seqdef/schemes/1
+Pseudomonas aeruginosa	bigsdb_auth	PubMLST	PubMLST	https://rest.pubmlst.org/db/pubmlst_paeruginosa_seqdef/schemes/1
+Salmonella enterica	enterobase			https://enterobase.warwick.ac.uk/schemes/Salmonella.Achtman7GeneMLST
+Salmonella diarizonae	enterobase			https://enterobase.warwick.ac.uk/schemes/Salmonella.Achtman7GeneMLST
+Salmonella houtenae	enterobase			https://enterobase.warwick.ac.uk/schemes/Salmonella.Achtman7GeneMLST
+Yersinia enterocolitica	enterobase			https://enterobase.warwick.ac.uk/schemes/Yersinia.Achtman7GeneMLST/
+Yersinia pestis	enterobase			https://enterobase.warwick.ac.uk/schemes/Yersinia.Achtman7GeneMLST/
+Staphylococcus aureus	bigsdb_auth	PubMLST	PubMLST	https://rest.pubmlst.org/db/pubmlst_saureus_seqdef/schemes/1
+Staphylococcus epidermidis	bigsdb_auth	PubMLST	PubMLST	https://rest.pubmlst.org/db/pubmlst_sepidermidis_seqdef/schemes/1
+Staphylococcus pseudintermedius	bigsdb_auth	PubMLST	PubMLST	https://rest.pubmlst.org/db/pubmlst_spseudintermedius_seqdef/schemes/1
+Streptococcus agalactiae	bigsdb_auth	PubMLST	PubMLST	https://rest.pubmlst.org/db/pubmlst_sagalactiae_seqdef/schemes/1
+Streptococcus pneumoniae	bigsdb_auth	PubMLST	PubMLST	https://rest.pubmlst.org/db/pubmlst_spneumoniae_seqdef/schemes/1
+Streptococcus pyogenes	bigsdb_auth	PubMLST	PubMLST	https://rest.pubmlst.org/db/pubmlst_spyogenes_seqdef/schemes/1
+Streptococcus suis	bigsdb_auth	PubMLST	PubMLST	https://rest.pubmlst.org/db/pubmlst_ssuis_seqdef/schemes/1
+Vibrio cholerae	bigsdb_auth	PubMLST	PubMLST	https://rest.pubmlst.org/db/pubmlst_vcholerae_seqdef/schemes/1
+Vibrio parahaemolyticus	bigsdb_auth	PubMLST	PubMLST	https://rest.pubmlst.org/db/pubmlst_vparahaemolyticus_seqdef/schemes/1
